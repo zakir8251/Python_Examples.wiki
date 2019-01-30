@@ -1,4 +1,4 @@
-# Python-numpy-pandas How tos/ quick and dirty tricks
+# Python quick and dirty tricks
 ***
 ## File IO
 ***
