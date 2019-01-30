@@ -18,3 +18,14 @@
 	after = after.replace(" ", "_"); after = after.replace("-", "_");
 	print(f"Before: {filename} After: {after}")
         os.rename(filename, after)
+
+### Sort filenames in natural order
+Say 
+    files = [log_1.txt, log_54.txt, log_2.txt, log_5.txt log_11.txt, log_12.txt]
+Python's In-built sort is `lexicographical order` i.e `dictionary order`  
+    sorted(flies)
+    [log_1.txt, log_11.txt, log_12.txt, log_2.txt, log_5.txt, log_55.txt ]
+To achieve natural order i.e `[log_1.txt, log_2.txt, log_5.txt, log_11.txt, log_12.txt, log_55.txt]` 
+Extract the number from the file name and sort by it. Solution using lambda:-
+    pdf_files.sort(key=lambda x: int(x[x.find('_')+1 : x.find('.')]))
+C++ example see this [natural_order_sort.cpp](https://github.com/zakir8251/PracticeCode/blob/master/natural_order_sort.cpp)
