@@ -3,6 +3,6 @@
 
 ***
 ### Data Frame - Efficiently iterating over all rows
-for row in df.itertuples():
-	print(f"{row.Col_1} : {row.Col_2}")
+    for row in df.itertuples():
+        print(f"{row.Col_1} : {row.Col_2}")
 ***
