@@ -1,6 +1,7 @@
 # Python-numpy-pandas How tos/ quick and dirty tricks
+***
 ## File IO
-
+***
 ### Create a folder in CWD(Current working directory)
     import sys, os
     my_dir = os.path.join(os.getcwd(), 'temp')
@@ -11,11 +12,9 @@
     import glob
     my_files = glob.glob(my_dir+ '/' +"log_*.txt")
 
-### Rename all files in current directory replacing all ' ', '-' and '__' by '_'
+### Rename all files in current directory replacing all ' ' and '-' by '_'
     for filename in os.listdir(os.path.dirname(os.path.abspath(__file__))):
 	after = filename
-	after = after.replace(" ", "_")
-	after = after.replace("-", "_")
-	after = after.replace("__", "_")
+	after = after.replace(" ", "_"); after = after.replace("-", "_");
 	print(f"Before: {filename} After: {after}")
         os.rename(filename, after)
