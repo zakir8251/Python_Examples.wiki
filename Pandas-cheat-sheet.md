@@ -9,3 +9,12 @@
     for row in df.itertuples():
         print(f"{row.Col_1} : {row.Col_2}")
 ***
+
+### Data Frame - Filtration
+This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-depth analysis with performance plotted in a great amount of detail. Here are a few convenient ways:-  
+
+    df[df['col'] == val] # Slows down with df length
+    df[df['col'].values == val] # np version scales up very well
+    df.query('col == val') # Scales up well
+
+***
