@@ -19,8 +19,10 @@ This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-
 
 ***
 ### Data Frame - Update all the values of a particular column
-    df.head()
-![df](http://localhost:8888/notebooks/python_for_data_science_edlitera/df.png)
+    df['Name'] = df['Name'].str[:5]   #Strip name to 5 char s only
+    df = df.assign(PassengerId = 420) #Update all Passenger's ID to 420 
+    df['Survived'] = df['Survived'].apply(lambda x: 'Fortunate' if x==1 else 'Unfortunate')
+
 ***
 
 ***
