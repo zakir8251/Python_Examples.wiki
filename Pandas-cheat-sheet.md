@@ -28,6 +28,13 @@ This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-
 [data frame after](https://github.com/zakir8251/Python_Examples/blob/master/df_after.PNG)
 
 ***
+
+### Data Frame - Delete/Insert column 
+    df.drop(['col_name'], axis=1, inplace=True)
+    df.insert(loc=3, column='col_name', value=new_col)
+
+***
+
 ### Data Frame - Transform categorical features to numeric
 
 ***
