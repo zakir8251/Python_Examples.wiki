@@ -18,3 +18,11 @@ This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-
     df.query('col == val') # Scales up well
 
 ***
+### Data Frame - Update all the values of a particular column
+    df.head()
+![df](http://localhost:8888/notebooks/python_for_data_science_edlitera/df.png)
+***
+
+***
+### Data Frame - Transform categorical features to numeric
+***
