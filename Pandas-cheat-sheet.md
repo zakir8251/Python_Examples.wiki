@@ -19,13 +19,13 @@ This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-
 
 ***
 ### Data Frame - Update all the values of a particular column
-[data frame before](https://github.com/zakir8251/Python_Examples/blob/master/df.PNG)  
+![data frame before](https://github.com/zakir8251/Python_Examples/blob/master/df.PNG)  
 
     df['Name'] = df['Name'].str[:5]   #Strip name to 5 char s only
     df = df.assign(PassengerId = 420) #Update all Passenger's ID to 420 
     df['Survived'] = df['Survived'].apply(lambda x: 'Fortunate' if x==1 else 'Unfortunate')  
 
-[data frame after](https://github.com/zakir8251/Python_Examples/blob/master/df_after.PNG)
+![data frame after](https://github.com/zakir8251/Python_Examples/blob/master/df_after.PNG)
 
 ***
 
