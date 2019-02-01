@@ -1,7 +1,7 @@
 ### Data Frame - cleaning column names
     df.columns = df.columns.str.replace(r'\s+', '_') #This replaces ' ' with '_' in columns  
 
-`df.columns` is of type `index` dence can be converted to string and cleaned up in a _chained_ fashion  
+`df.columns` is of type `index` hence can be converted to string and cleaned up in a _chained_ fashion  
 
     df.columns = df.columns.str.replace('.', '_').str.replace('(','').replace(')','')
 ***
