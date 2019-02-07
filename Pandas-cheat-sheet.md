@@ -36,5 +36,11 @@ This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-
 ***
 
 ### Data Frame - Transform categorical features to numeric
+    embarked_dummies = pd.get_dummies(df['Embarked'], prefix='Embarked@')
+    embarked_dummies.head()
+![data frame before](https://github.com/zakir8251/Python_Examples/blob/master/categorical_to_numeric.PNG)
 
+    df = pd.merge(df, embarked_dummies, left_index=True, right_index=True).drop(['Embarked'], axis=1)
+    df.head()
+![data frame after](https://github.com/zakir8251/Python_Examples/blob/master/categorical_to_numeric_II.PNG)
 ***
