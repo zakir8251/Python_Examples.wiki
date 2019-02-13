@@ -18,15 +18,19 @@ This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-
     df.query('col == val') # Scales up well
 
 ***
-### Data Frame - Update all the values of a particular column
-![data frame before](https://github.com/zakir8251/Python_Examples/blob/master/df.PNG)  
 
-    df['Name'] = df['Name'].str[:5]   #Strip name to 5 char s only
-    df = df.assign(PassengerId = 420) #Update all Passenger's ID to 420 
-    df['Survived'] = df['Survived'].apply(lambda x: 'Fortunate' if x==1 else 'Unfortunate')  
+### Data Frame - Filtration
+This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-depth analysis with performance plotted in a great amount of detail. Here are a few convenient ways:-  
 
-![data frame after](https://github.com/zakir8251/Python_Examples/blob/master/df_after.PNG)
+    df[df['col'] == val] # Slows down with df length
+    df[df['col'].values == val] # np version scales up very well
+    df.query('col == val') # Scales up well
 
+***
+
+### Data Frame - Slicing
+    df.loc['row_1':'row_2', 'col_1':'col_2'] #Label based
+    df.iloc[10:20, 2:6] #Index based    
 ***
 
 ### Data Frame - Delete/Insert column 
