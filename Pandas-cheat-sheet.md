@@ -20,7 +20,7 @@ This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-
 
 ### Data Frame - Slicing Rows and Columns
     df.loc['row_1':'row_2', 'col_1':'col_2'] #Label based
-    df.iloc[10:20, 2:6] # 0-based indexes
+    df.iloc[10:20, 2:6] # 0-based indexes; excludes last item
 ***
 
 ### Data Frame - Delete/Insert column 
