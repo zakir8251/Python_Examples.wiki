@@ -38,6 +38,9 @@ This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-
 ***
 
 ### Data Frame - Transform categorical features to numeric
+    df
+![data frame orig](https://github.com/zakir8251/Python_Examples/blob/master/df.PNG)
+
     embarked_dummies = pd.get_dummies(df['Embarked'], prefix='Embarked@')
     embarked_dummies.head()
 ![data frame before](https://github.com/zakir8251/Python_Examples/blob/master/categorical_to_numeric.PNG)
