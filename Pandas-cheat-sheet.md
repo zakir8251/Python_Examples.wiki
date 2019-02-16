@@ -46,3 +46,35 @@ This [Stack Overflow Link](https://stackoverflow.com/a/46165056/1315171) has in-
     df.head()
 ![data frame after](https://github.com/zakir8251/Python_Examples/blob/master/categorical_to_numeric_II.PNG)
 ***
+
+### Data cleaning - deleting the samples(rows) based on condition
+    np.random.seed(0)
+    df = np.abs(pd.DataFrame(np.random.randn(5,5), columns=list('ABCDE')))
+          A         B         C         D         E
+    0  1.764052  0.400157  0.978738  2.240893  1.867558
+    1 -0.977278  0.950088 -0.151357 -0.103219  0.410599
+    2  0.144044  1.454274  0.761038  0.121675  0.443863
+    3  0.333674  1.494079 -0.205158  0.313068 -0.854096
+    4 -2.552990  0.653619  0.864436 -0.742165  2.269755
+    
+    df > 0 # A boolean df satisfying the condition
+          A     B      C      D      E
+    0   True  True   True   True   True
+    1  False  True  False  False   True
+    2   True  True   True   True   True
+    3   True  True  False   True  False
+    4  False  True   True  False   True
+    
+    (df > 0).all(axis=1) # A boolean series for all rows satisfying the condition
+    0     True
+    1    False
+    2     True
+    3    False
+    4    False
+    dtype: bool
+   
+    df[(df > 0).all(axis=1)] # Filter out rows from data frame based on the condition
+          A         B         C         D         E
+    0  1.764052  0.400157  0.978738  2.240893  1.867558
+    2  0.144044  1.454274  0.761038  0.121675  0.443863
+***
