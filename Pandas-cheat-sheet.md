@@ -98,7 +98,7 @@ Problem: Delete all columns with more than 1 negative values
     3  0.333674  1.494079 -0.205158  0.313068 -0.854096
     4 -2.552990  0.653619  0.864436 -0.742165  2.269755
 
-    dft<0
+    df<0
          A      B      C      D      E
     0  False  False  False  False  False
     1   True  False   True   True  False
@@ -106,7 +106,7 @@ Problem: Delete all columns with more than 1 negative values
     3  False  False   True  False   True
     4   True  False  False   True  False
 
-    (dft<0).sum(axis=0)
+    (df<0).sum(axis=0)
     A    2
     B    0
     C    2
@@ -114,7 +114,7 @@ Problem: Delete all columns with more than 1 negative values
     E    1
     dtype: int64
 
-    dft.loc[:,(dft<0).sum(axis=0) <=1]
+    df.loc[:,(df<0).sum(axis=0) <=1]
           B         E
     0  0.400157  1.867558
     1  0.950088  0.410599
