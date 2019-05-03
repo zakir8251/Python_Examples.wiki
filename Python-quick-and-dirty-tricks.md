@@ -37,8 +37,8 @@ C++ example see this [natural_order_sort.cpp](https://github.com/zakir8251/Pract
     import import re  
     filter(None, re.split("[, \-!?]+", "Hey, you - what are you doing here!?"))
 Output list: `['Hey', 'you', 'what', 'are', 'you', 'doing', 'here']`  
-where:
 
+Where:
 * the […] matches one of the separators listed inside,
 * the \- in the regular expression is here to prevent the special interpretation of - as a character range indicator (as in A-Z),
 * the + skips one or more delimiters (it could be omitted thanks to the filter(), but this would unnecessarily produce empty strings between matched separators), and
