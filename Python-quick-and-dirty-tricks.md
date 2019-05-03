@@ -36,7 +36,7 @@ C++ example see this [natural_order_sort.cpp](https://github.com/zakir8251/Pract
 ### Split a string on multiple characters say comma(','), space(' ') and hiphen('-') etc..
     import import re  
     filter(None, re.split("[, \-!?]+", "Hey, you - what are you doing here!?"))
-Output list: `['Hey', 'you', 'what', 'are', 'you', 'doing', 'here']`
+Output list: `['Hey', 'you', 'what', 'are', 'you', 'doing', 'here']`  
 where:
 
 * the […] matches one of the separators listed inside,
